@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Masnun Siam&#39;s GitHub Stats, Rank: A-</title>
-        <desc id="descId">Total Stars Earned: 19, Total Commits  : 11617, Total PRs: 3406, Total Issues: 3356, Contributed to (last year): 19</desc>
+        <desc id="descId">Total Stars Earned: 19, Total Commits  : 11630, Total PRs: 3408, Total Issues: 3359, Contributed to (last year): 19</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 71.74357246021512;
+        stroke-dashoffset: 71.74345283114215;
       }
     }
   
